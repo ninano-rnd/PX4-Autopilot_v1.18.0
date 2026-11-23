@@ -135,7 +135,7 @@ void GeofenceChecks::checkAndReport(const Context &context, Report &reporter)
 						    events::Log::Error, "Contingency geofence breach: approaching or outside the fence");
 
 			if (reporter.mavlink_log_pub()) {
-				mavlink_log_critical(reporter.mavlink_log_pub(), "Contingency geofence: approaching or outside the fence\t");
+				mavlink_log_critical(reporter.mavlink_log_pub(), "Contingency geofence: approaching the fence\t");
 			}
 		}
 	}
