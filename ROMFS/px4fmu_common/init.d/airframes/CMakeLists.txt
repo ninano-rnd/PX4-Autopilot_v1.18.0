@@ -78,6 +78,8 @@ if(CONFIG_MODULES_MC_RATE_CONTROL)
 		4500_clover4
 		4601_droneblocks_dexi_5
 		4901_crazyflie21
+		31401_bubo_4s
+
 
 		# [5000, 5999] Quadrotor +
 		5001_quad_+
@@ -139,6 +141,7 @@ if(CONFIG_MODULES_VTOL_ATT_CONTROL)
 		13100_generic_vtol_tiltrotor
 		13030_generic_vtol_quad_tiltrotor
 		13200_generic_vtol_tailsitter
+		13201_generic_vtol_quad_tailsitter
 	)
 endif()
 

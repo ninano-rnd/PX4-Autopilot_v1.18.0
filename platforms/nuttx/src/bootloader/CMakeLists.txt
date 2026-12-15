@@ -33,5 +33,11 @@
 
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/common)
 
+# Zephyr distinguishes its application VBUS override from the bootloader.
+# Scope this define to the custom board; standard board builds are unchanged.
+if(PX4_BOARD STREQUAL "ninano_zephyr")
+	add_compile_definitions(BUILD_BOOTLOADER)
+endif()
+
 add_subdirectory(common)
 add_subdirectory(${PX4_CHIP_MANUFACTURER})
